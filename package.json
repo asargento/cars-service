@@ -20,7 +20,8 @@
     "lint:fix": "eslint . --fix",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "code:check": "npm run lint && npm run typecheck && npm run format:check"
   },
   "dependencies": {
     "@aws-lambda-powertools/event-handler": "^2.32.0",

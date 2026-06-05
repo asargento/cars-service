@@ -8,11 +8,7 @@ import { type Logger } from '@aws-lambda-powertools/logger';
 import { NotFoundError, Router } from '@aws-lambda-powertools/event-handler/http';
 import { type HandlerResponse } from '@aws-lambda-powertools/event-handler/types';
 import type { UseCaseFactory } from '@application/factories/use-case-factory';
-import {
-  type CarResponseProps,
-  CarResponseSchema,
-  CreateCarRequestSchema,
-} from '@shared/schemas';
+import { type CarResponseProps, CarResponseSchema, CreateCarRequestSchema } from '@shared/schemas';
 import { CarNotFoundError } from '@domain/errors';
 
 export type { CarCreateRequestProps as CarCreateProps } from '@shared/schemas';
